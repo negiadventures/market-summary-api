@@ -1,0 +1,9 @@
+mysql-connector-python
+fastapi
+yfinance
+pydantic
+schedule
+uvicorn
+openai
+fastapi[all]
+starlette
